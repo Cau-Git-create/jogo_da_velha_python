@@ -21,7 +21,7 @@
 <h2>Funcionalidades</h2>
 
 <ul>
-    <li>Dois jogados (X e O)</li>
+    <li>Dois jogadores (X e O)</li>
     <li>Tabuleiro 3x3 com noves casas</li>
     <li>Alternância automática de turnos</li>
     <li>Indicação de qual jogador está na vez</li>
